@@ -225,17 +225,17 @@
 #
 # LIBGPG-ERROR (aka GPGRT)
 #
-#+macro: gpgrt_ver  1.61
-#+macro: gpgrt_date 2026-05-07
-#+macro: gpgrt_size 1098k
-#+macro: gpgrt_sha1 ec35eea78798a0321986168ea28d55baccd5934b
-#+macro: gpgrt_sha2 7a85413f2bc354f4f8aa832b718af122e48965e9e0eb9012ee659c13c6385c93
+#+macro: gpgrt_ver  1.62
+#+macro: gpgrt_date 2026-11-30
+#+macro: gpgrt_size 1118k
+#+macro: gpgrt_sha1 fde1b3ac3dbbca3971069528d22e3627d67615c5
+#+macro: gpgrt_sha2 d83366a8b18ed79fcd8225bf5711bf7091edde40728b6a490b8ad0a7c012efd7
 #
-#+macro: libgpg_error_ver  1.61
-#+macro: libgpg_error_date 2026-05-07
-#+macro: libgpg_error_size 1098k
-#+macro: libgpg_error_sha1 ec35eea78798a0321986168ea28d55baccd5934b
-#+macro: libgpg_error_sha2 7a85413f2bc354f4f8aa832b718af122e48965e9e0eb9012ee659c13c6385c93
+#+macro: libgpg_error_ver  1.62
+#+macro: libgpg_error_date 2026-11-30
+#+macro: libgpg_error_size 1118k
+#+macro: libgpg_error_sha1 fde1b3ac3dbbca3971069528d22e3627d67615c5
+#+macro: libgpg_error_sha2 d83366a8b18ed79fcd8225bf5711bf7091edde40728b6a490b8ad0a7c012efd7
 
 
 #
