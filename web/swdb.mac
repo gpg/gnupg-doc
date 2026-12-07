@@ -215,11 +215,11 @@
 #
 # LIBKSBA
 #
-#+macro: libksba_ver  1.9.1
-#+macro: libksba_date 2026-11-19
-#+macro: libksba_size 749k
-#+macro: libksba_sha1 12208373c9f3fe624019d93faa7d02c19f4a71ee
-#+macro: libksba_sha2 9afdd398b4a076735e1e7fd29c7f6e7670b6c382aee2d3a55aa937b283f43e5b
+#+macro: libksba_ver  1.9.2
+#+macro: libksba_date 2026-12-07
+#+macro: libksba_size 750k
+#+macro: libksba_sha1 1497507924e97df73437ad842b52de9e28c0493d
+#+macro: libksba_sha2 c7e7cf0fa8c556bcd80758bf2dc842bc023fd07461ea684789029db4252c1122
 
 
 #
