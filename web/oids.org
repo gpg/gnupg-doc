@@ -4,14 +4,37 @@
 * OID Registry
 
 The OID 1.3.6.1.4.1.11591 has been assigned to the GNU project. The
-list below shows only the OIDs relevant for GnuPG. You find the
-definitive list in the [[http://www.gnu.org/prep/standards/html_node/OID-Allocations.html][GNU Standards document]].
+list below shows only the OIDs relevant for GnuPG.  This list should
+be in sync with the list in the GnuPG's doc/DETAILS file.  You find
+the full definitive list of the GNU arc in the [[http://www.gnu.org/prep/standards/html_node/OID-Allocations.html][GNU Standards document]].
 
   - 1.3.6.1.4.1.11591.2 :: GnuPG (Ägypten)
 
     - 1.3.6.1.4.1.11591.2.1 :: notation
 
       - 1.3.6.1.4.1.11591.2.1.1 :: pkaAddress
+
+      - 1.3.6.1.4.1.11591.2.1.2 :: manuNotation (as IA5String)
+
+      - 1.3.6.1.4.1.11591.2.2 :: X.509 extensions
+        - 1.3.6.1.4.1.11591.2.2.1  :: standaloneCertificate
+        - 1.3.6.1.4.1.11591.2.2.2  :: wellKnownPrivateKey
+        - 1.3.6.1.4.1.11591.2.2.10 :: OpenPGP KDF/KEK parameter
+      - 1.3.6.1.4.1.11591.2.3 :: CMS contentType
+        - 1.3.6.1.4.1.11591.2.3.1 :: OpenPGP keyblock (octet string)
+      - 1.3.6.1.4.1.11591.2.4 :: LDAP stuff
+        - 1.3.6.1.4.1.11591.2.4.1 :: LDAP attributes
+          - 1.3.6.1.4.1.11591.2.4.1.1 :: gpgFingerprint attribute
+          - 1.3.6.1.4.1.11591.2.4.1.2 :: gpgSubFingerprint attribute
+          - 1.3.6.1.4.1.11591.2.4.1.3 :: gpgMailbox attribute
+          - 1.3.6.1.4.1.11591.2.4.1.4 :: gpgSubCertID attribute
+        - 1.3.6.1.4.1.11591.2.5 :: LDAP URL extensions
+          - 1.3.6.1.4.1.11591.2.5.1 :: gpgNtds=1 (auth. with current AD user)
+        - 1.3.6.1.4.1.11591.2.6 :: GnuPG extended key usage (smartcards)
+          - 1.3.6.1.4.1.11591.2.6.1 :: use for certification key
+          - 1.3.6.1.4.1.11591.2.6.2 :: use for signing key
+          - 1.3.6.1.4.1.11591.2.6.3 :: use for encryption key
+          - 1.3.6.1.4.1.11591.2.6.4 :: use for authentication key
 
     - 1.3.6.1.4.1.11591.2.12242973 :: Invalid encoded OID
 
@@ -47,6 +70,7 @@ definitive list in the [[http://www.gnu.org/prep/standards/html_node/OID-Allocat
       specified by RFC-7748.  However we used the name X25519 already
       as an alias for Curve25519 in Libgcrypt with slighly different
       semantics.
-
+    - 1.3.6.1.4.1.11591.15.27 :: ietf25.  This is actually ED25519 as
+      specified by RFC-7748.
 
 You can search for OIDs at [[http://www.alvestrand.no/objectid/][Alvestrand]] .
