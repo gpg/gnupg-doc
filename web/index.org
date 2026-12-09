@@ -75,6 +75,14 @@ The latest release news:\\
 # GnuPG's latest news are available as [[http://feedvalidator.org/check.cgi?url%3Dhttps://www.gnupg.org/news.en.rss][RSS 2.0 compliant]] feed.  Just
 # point or paste the [[news.en.rss][RSS file]] into your aggregator.
 
+** GnuPG 2.5.25 released (2026-12-09)
+
+We are pleased to announce the availability of a new GnuPG release:
+Version 2.5.25.  This version brings new features to gpgsm and fixes a
+couple of bugs.
+
+{[[https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000518.html][Read more]]}
+
 ** Security advisory T8557 for GPGME (2026-11-20)                 :important:
 
 A critical security bug was found in GPGME.  A new version of GPGME as
